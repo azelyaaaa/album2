@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Polaroid Kenangan</title>
+    <style>
+        body {
+            background-color: #e5e5e5;
+            background-image: radial-gradient(#d1d1d1 1px, transparent 1px);
+            background-size: 20px 20px; /* Efek tekstur meja */
+            font-family: 'Permanent Marker', cursive, sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            color: #444;
+            margin-bottom: 50px;
+        }
+
+        .gallery {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            height: 600px; /* Ruang untuk penyebaran foto */
+        }
+
+        .polaroid {
+            position: absolute;
+            background: white;
+            padding: 15px 15px 40px 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            width: 200px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .polaroid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            filter: sepia(20%); /* Efek vintage */
+        }
+
+        .caption {
+            margin-top: 15px;
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        /* Penempatan Acak (Rotasi dan Posisi) */
+        .p1 { top: 7%; left: 5%; transform: rotate(-10deg); }
+        .p2 { top: 5%; left: 37%; transform: rotate(5deg); }
+        .p3 { top: 60%; left: 15%; transform: rotate(-5deg); }
+        .p4 { top: 70%; left: 55%; transform: rotate(12deg); }
+        .p5 { top: 10%; left: 70%; transform: rotate(-8deg); }
+
+        /* Efek saat foto didekati kursor */
+        .polaroid:hover {
+            transform: scale(1.1) rotate(0deg) !important;
+            z-index: 10;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+
+        /* Responsif untuk layar kecil */
+        @media (max-width: 768px) {
+            .gallery { height: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+            .polaroid { position: relative; top: auto; left: auto; transform: rotate(0deg) !important; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <h1>Album Kenangan</h1>
+
+    <div class="gallery">
+        <div class="polaroid p1">
+            <img src="https://raw.githubusercontent.com/azelyaaaa/album/d8ca24dcd510f041c053199a6e76249730d9da18/WhatsApp%20Image%202026-02-12%20at%2017.10.21.jpeg" alt="Kenangan 1">
+            <div class="caption">Mom and Son</div>
+        </div>
+
+        <div class="polaroid p2">
+            <img src="https://github.com/azelyaaaa/album/blob/main/WhatsApp%20Image%202026-02-12%20at%2017.13.43.jpeg?raw=true" alt="Kenangan 2">
+            <div class="caption">Son</div>
+        </div>
+
+        <div class="polaroid p3">
+            <img src="https://github.com/azelyaaaa/album/blob/main/WhatsApp%20Image%202026-02-12%20at%2017.10.23.jpeg?raw=true" alt="Kenangan 3">
+            <div class="caption">Family</div>
+        </div>
+
+        <div class="polaroid p4">
+            <img src="https://github.com/azelyaaaa/album/blob/main/WhatsApp%20Image%202026-02-12%20at%2017.10.22.jpeg?raw=true" alt="Kenangan 4">
+            <div class="caption">Friend</div>
+        </div>
+    </div>
+
+</body>
+</html>
